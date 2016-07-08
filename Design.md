@@ -18,4 +18,4 @@ Welcome to the obstacle-avoidance-rpi wiki!
 
 * Breadboard
 * Wires (M-M,M-F,F-F)
-
+* Resistors (1K Ohms)
