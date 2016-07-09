@@ -29,4 +29,6 @@ Welcome to the obstacle-avoidance-rpi wiki!
 1. The GPIO pin of RPi has to be connected between 2 1K Ohm resistors, one connected the echo pin of sensor and other connected connected to the GND. This is done to reduce the 5V to 2.5V because GPIO pin cannot handle 5V.
 2. Trigger pin has to be connected to one of the GPIO pins in RPi (GPIO pin to be configured as output)
 3. VCC and GND of the sensor should be connected to the VCC and GND of the RPi3 respectively.
+
 ### Motors
+[Motor connections](https://drive.google.com/open?id=0Bwp4zCnQ0Cd7MExQRXJ4dGNPNkdqT19tdVc1X21kZmF4dzBR)
