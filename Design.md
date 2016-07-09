@@ -32,3 +32,6 @@ Welcome to the obstacle-avoidance-rpi wiki!
 
 ### Motors
 [Motor connections](https://drive.google.com/open?id=0Bwp4zCnQ0Cd7MExQRXJ4dGNPNkdqT19tdVc1X21kZmF4dzBR)
+
+Motor controller acts as a gateway of voltage supply to the motors. The gateway is controlled by the ENA1, ENA2, IN1, IN2 which are connected to the RPi GPIO pins (per motor)
+Before a motor can be controlled its corresponding ENA pins need to be set to high. By switching high / low to the IN1 and IN2 pins the motors can be made to spin in forward or backward directions
